@@ -21,3 +21,8 @@ Treat / Medkit
 Dismiss
 - Removes the pet and hides the HUD and interaction menu.
 
+## Examples
+Upload screenshots to these paths to show examples:
+
+![Pet Sit](images/pet_sit.png)
+![Enter Vehicle](images/pet_vehicle.png)
