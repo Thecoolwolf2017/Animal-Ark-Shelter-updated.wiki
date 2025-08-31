@@ -14,8 +14,3 @@ Input Lock
 
 Tips
 - If the scene looks off for your shelter, nudge the offsets by 0.5–1.0.
-
-## Example Framing
-Upload an example framing screenshot to images/camera_framing.png and it will show here:
-
-![Framing](images/camera_framing.png)
